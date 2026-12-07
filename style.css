@@ -16,7 +16,9 @@ a{color:inherit}
 .bar{display:flex;justify-content:space-between;padding:1.4rem 0;font-weight:700;border-bottom:1px solid #ffffff30}
 .bar a{text-decoration:none;border-bottom:2px solid var(--gold)}
 .hero{padding:4rem 0 3.5rem}
-.hero h1{font-size:clamp(6.5rem,26vw,21rem);font-weight:900;font-stretch:125%;line-height:.8;letter-spacing:-.04em;margin-left:-.04em}
+.namerow{display:flex;align-items:flex-end;gap:1.2rem}
+.hero h1{font-size:clamp(4rem,12vw,7.5rem);font-weight:900;font-stretch:125%;line-height:.85;letter-spacing:-.03em;margin-left:-.03em}
+.mark{width:clamp(2.6rem,7vw,4.4rem);height:auto;flex:none;margin-bottom:.3rem}
 .hero .lead{font-size:clamp(1.8rem,4.2vw,3.2rem);line-height:1.1;max-width:44rem;margin-top:2.2rem;color:#dbe5ff}
 .hero .lead em{color:var(--gold)}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff50;margin-top:3.5rem}
